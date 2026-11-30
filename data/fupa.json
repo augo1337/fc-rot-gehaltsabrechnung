@@ -1,6 +1,6 @@
 {
   "team": "fc-rot-m1-2026-27",
-  "generatedAt": "2026-11-23T17:00:34.000Z",
+  "generatedAt": "2026-11-30T17:58:18.326Z",
   "players": [
     {
       "slug": "hakan-derin-379978",
@@ -207,6 +207,160 @@
     }
   ],
   "matches": [
+    {
+      "id": 15062173,
+      "slug": "sg-horrenberg-m1-fc-rot-m1-261129",
+      "date": "2026-11-29",
+      "opponent": "SG Horrenberg",
+      "isHome": false,
+      "result": "draw",
+      "score": "1:1",
+      "lineup": [
+        {
+          "slug": "nils-zur-wieden-941541",
+          "firstName": "Nils",
+          "lastName": "zur Wieden",
+          "position": "Torwart",
+          "starting": true,
+          "minutesPlayed": 90,
+          "goals": 0,
+          "yellowCard": 0,
+          "redCard": 0
+        },
+        {
+          "slug": "lukas-harmsen-373697",
+          "firstName": "Lukas",
+          "lastName": "Harmsen",
+          "position": "Abwehr",
+          "starting": true,
+          "minutesPlayed": 90,
+          "goals": 0,
+          "yellowCard": 0,
+          "redCard": 0
+        },
+        {
+          "slug": "moritz-strompf-886139",
+          "firstName": "Moritz",
+          "lastName": "Strompf",
+          "position": "Abwehr",
+          "starting": true,
+          "minutesPlayed": 90,
+          "goals": 0,
+          "yellowCard": 0,
+          "redCard": 0
+        },
+        {
+          "slug": "adrian-berzel-571938",
+          "firstName": "Adrian",
+          "lastName": "Berzel",
+          "position": "Mittelfeld",
+          "starting": true,
+          "minutesPlayed": 90,
+          "goals": 0,
+          "yellowCard": 0,
+          "redCard": 0
+        },
+        {
+          "slug": "dominik-jordan-232287",
+          "firstName": "Dominik",
+          "lastName": "Jordan",
+          "position": "Mittelfeld",
+          "starting": true,
+          "minutesPlayed": 90,
+          "goals": 1,
+          "yellowCard": 0,
+          "redCard": 0
+        },
+        {
+          "slug": "kevin-mueller-388215",
+          "firstName": "Kevin",
+          "lastName": "Müller",
+          "position": "Mittelfeld",
+          "starting": true,
+          "minutesPlayed": 89,
+          "goals": 0,
+          "yellowCard": 0,
+          "redCard": 0
+        },
+        {
+          "slug": "yannis-said-464944",
+          "firstName": "Yannis",
+          "lastName": "Said",
+          "position": "Mittelfeld",
+          "starting": true,
+          "minutesPlayed": 90,
+          "goals": 0,
+          "yellowCard": 0,
+          "redCard": 0
+        },
+        {
+          "slug": "benjamin-sailer-298217",
+          "firstName": "Benjamin",
+          "lastName": "Sailer",
+          "position": "Mittelfeld",
+          "starting": true,
+          "minutesPlayed": 90,
+          "goals": 0,
+          "yellowCard": 0,
+          "redCard": 0
+        },
+        {
+          "slug": "jannis-schuhmacher-867916",
+          "firstName": "Jannis",
+          "lastName": "Schuhmacher",
+          "position": "Mittelfeld",
+          "starting": true,
+          "minutesPlayed": 78,
+          "goals": 0,
+          "yellowCard": 0,
+          "redCard": 0
+        },
+        {
+          "slug": "jannis-schuhmacher-496868",
+          "firstName": "Jannis",
+          "lastName": "Schuhmacher",
+          "position": "Mittelfeld",
+          "starting": true,
+          "minutesPlayed": 69,
+          "goals": 0,
+          "yellowCard": 0,
+          "redCard": 0
+        },
+        {
+          "slug": "ignjat-radenkovic-2050099",
+          "firstName": "Ignjat",
+          "lastName": "Radenkovic",
+          "position": "Abwehr",
+          "starting": false,
+          "minutesPlayed": 7,
+          "goals": 0,
+          "yellowCard": 0,
+          "redCard": 0
+        },
+        {
+          "slug": "tobias-longo-530275",
+          "firstName": "Tobias",
+          "lastName": "Longo",
+          "position": "Mittelfeld",
+          "starting": false,
+          "minutesPlayed": 12,
+          "goals": 0,
+          "yellowCard": 0,
+          "redCard": 0
+        },
+        {
+          "slug": "manuel-sailer-56815",
+          "firstName": "Manuel",
+          "lastName": "Sailer",
+          "position": "Angriff",
+          "starting": false,
+          "minutesPlayed": 21,
+          "goals": 0,
+          "yellowCard": 0,
+          "redCard": 0
+        }
+      ]
+    },
     {
       "id": 15062172,
       "slug": "sg-dielheim-m1-fc-rot-m1-261122",
